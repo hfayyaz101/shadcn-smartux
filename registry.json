@@ -1,0 +1,140 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "smartux",
+  "homepage": "https://hfayyaz101.github.io/shadcn-smartux/",
+  "items": [
+    {
+      "name": "hold-to-confirm",
+      "type": "registry:ui",
+      "title": "Hold to Confirm",
+      "description": "Hold to fill. Release early to drain.",
+      "registryDependencies": ["button"],
+      "files": [
+        {
+          "path": "components/ui/hold-to-confirm.tsx",
+          "type": "registry:ui",
+          "target": "@ui/hold-to-confirm.tsx"
+        },
+        {
+          "path": "lib/hold-controller.ts",
+          "type": "registry:lib",
+          "target": "@lib/hold-controller.ts"
+        }
+      ]
+    },
+    {
+      "name": "toggle-squash",
+      "type": "registry:ui",
+      "title": "Toggle Squash",
+      "description": "The knob stretches while it moves, then lands round.",
+      "registryDependencies": ["switch"],
+      "files": [
+        {
+          "path": "components/ui/toggle-squash.tsx",
+          "type": "registry:ui",
+          "target": "@ui/toggle-squash.tsx"
+        }
+      ]
+    },
+    {
+      "name": "magnetic-button",
+      "type": "registry:ui",
+      "title": "Magnetic Button",
+      "description": "The button leans toward the cursor. The label leans farther.",
+      "registryDependencies": ["button"],
+      "files": [
+        {
+          "path": "components/ui/magnetic-button.tsx",
+          "type": "registry:ui",
+          "target": "@ui/magnetic-button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tab-pill-glide",
+      "type": "registry:ui",
+      "title": "Tab Pill Glide",
+      "description": "The pill front edge moves first. The back edge catches up later.",
+      "registryDependencies": ["tabs"],
+      "files": [
+        {
+          "path": "components/ui/tab-pill-glide.tsx",
+          "type": "registry:ui",
+          "target": "@ui/tab-pill-glide.tsx"
+        }
+      ]
+    },
+    {
+      "name": "skeleton-handoff",
+      "type": "registry:ui",
+      "title": "Skeleton Handoff",
+      "description": "The shimmer keeps traveling, and the content appears in its wake.",
+      "files": [
+        {
+          "path": "components/ui/skeleton-handoff.tsx",
+          "type": "registry:ui",
+          "target": "@ui/skeleton-handoff.tsx"
+        }
+      ]
+    },
+    {
+      "name": "button-to-progress",
+      "type": "registry:ui",
+      "title": "Button to Progress",
+      "description": "Click, and the button becomes progress. Then it turns back.",
+      "registryDependencies": ["button"],
+      "files": [
+        {
+          "path": "components/ui/button-to-progress.tsx",
+          "type": "registry:ui",
+          "target": "@ui/button-to-progress.tsx"
+        }
+      ]
+    },
+    {
+      "name": "origin-aware-menu",
+      "type": "registry:ui",
+      "title": "Origin Aware Menu",
+      "description": "The menu grows from the button you click. Close reverses the morph.",
+      "dependencies": ["@base-ui/react"],
+      "registryDependencies": ["dropdown-menu"],
+      "files": [
+        {
+          "path": "components/ui/origin-aware-menu.tsx",
+          "type": "registry:ui",
+          "target": "@ui/origin-aware-menu.tsx"
+        }
+      ]
+    },
+    {
+      "name": "search-expand",
+      "type": "registry:ui",
+      "title": "Search Expand",
+      "description": "The icon unrolls into a field. Close reverses the morph.",
+      "dependencies": ["lucide-react"],
+      "files": [
+        {
+          "path": "components/ui/search-expand.tsx",
+          "type": "registry:ui",
+          "target": "@ui/search-expand.tsx"
+        }
+      ]
+    },
+    {
+      "name": "smartux",
+      "type": "registry:item",
+      "title": "SmartUX",
+      "description": "Install every SmartUX component.",
+      "registryDependencies": [
+        "hfayyaz101/shadcn-smartux/hold-to-confirm",
+        "hfayyaz101/shadcn-smartux/toggle-squash",
+        "hfayyaz101/shadcn-smartux/magnetic-button",
+        "hfayyaz101/shadcn-smartux/tab-pill-glide",
+        "hfayyaz101/shadcn-smartux/skeleton-handoff",
+        "hfayyaz101/shadcn-smartux/button-to-progress",
+        "hfayyaz101/shadcn-smartux/origin-aware-menu",
+        "hfayyaz101/shadcn-smartux/search-expand"
+      ]
+    }
+  ]
+}

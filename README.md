@@ -13,6 +13,22 @@ Open [http://localhost:3000](http://localhost:3000).
 
 Live docs: [https://hfayyaz101.github.io/shadcn-smartux/](https://hfayyaz101.github.io/shadcn-smartux/)
 
+## Install
+
+The target app needs [shadcn/ui](https://ui.shadcn.com) already set up. SmartUX is built on the Base UI shadcn style (`base-nova`).
+
+Install every component:
+
+```bash
+npx shadcn@latest add hfayyaz101/shadcn-smartux/smartux
+```
+
+Or install one component:
+
+```bash
+npx shadcn@latest add hfayyaz101/shadcn-smartux/hold-to-confirm
+```
+
 ## Hold to Confirm
 
 ```tsx
